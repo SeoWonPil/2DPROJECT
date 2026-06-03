@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://cql5c37ibmtii"]
+
+[ext_resource type="Script" uid="uid://173ej5jlbjxe" path="res://item.gd" id="1_tnite"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_tnite"]
+load_path = "res://.godot/imported/주먹도끼.png-54ea7f949ad2b9125ab987a7d8898c7f.ctex"
+
+[node name="Item" type="Node2D" unique_id=1850863760]
+script = ExtResource("1_tnite")
+
+[node name="ItemSprite" type="Sprite2D" parent="." unique_id=1044305008]
+position = Vector2(631, 508)
+texture = SubResource("CompressedTexture2D_tnite")
